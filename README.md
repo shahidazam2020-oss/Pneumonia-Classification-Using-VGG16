@@ -351,7 +351,7 @@ base_model.trainable = False
 
 ### 📈 Training Monitoring
 
-Two important performance indicators are monitored:
+**Two important performance indicators are monitored:**
 
 **Training and Validation Loss**
 
