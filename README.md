@@ -638,7 +638,7 @@ MS Computer Science — Artificial Intelligence Specialization
 
 # 🤝 Contributing
 
-Contributions, suggestions, and constructive feedback are welcome.
+**Contributions, suggestions, and constructive feedback are welcome.**
 
 If you would like to improve this project:
 
