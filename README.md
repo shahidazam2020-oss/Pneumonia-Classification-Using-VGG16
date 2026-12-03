@@ -262,7 +262,7 @@ rescale = 1./255
 
 **In this project, the pretrained VGG16 architecture is used as a feature extractor.**
 
-The original classification head is removed, and custom dense layers are introduced for binary classification.
+**The original classification head is removed, and custom dense layers are introduced for binary classification.**
 
 ### ⚙️ Pretrained Model Configuration
 
