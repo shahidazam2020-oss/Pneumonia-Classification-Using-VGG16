@@ -359,7 +359,7 @@ base_model.trainable = False
 
 **Training and Validation Accuracy**
 
-Compares classification accuracy across training and validation datasets.
+**Compares classification accuracy across training and validation datasets.**
 
 ---
 
