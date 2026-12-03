@@ -367,7 +367,7 @@ base_model.trainable = False
 
 **After training, the model is evaluated using the independent test dataset.**
 
-The evaluation process includes:
+**The evaluation process includes:**
 
 | Metric | Purpose |
 |:---|:---|
