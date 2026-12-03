@@ -674,7 +674,7 @@ MS Computer Science — Artificial Intelligence Specialization
 
 # 📜 License
 
-No explicit license is currently specified for this repository.
+**No explicit license is currently specified for this repository.**
 
 Please contact the repository owner before redistributing or modifying project materials. Third-party datasets remain subject to their original licensing and usage terms.
 
