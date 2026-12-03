@@ -540,7 +540,7 @@ Pneumonia-Classification-Using-VGG16/
 
 # 🧠 Research Limitations
 
-Although this project demonstrates the application of transfer learning for medical image classification, several limitations should be considered.
+**Although this project demonstrates the application of transfer learning for medical image classification, several limitations should be considered.**
 
 - **Dataset Dependency:** Model performance depends on the quality and distribution of the selected dataset.
 - **Generalizability:** Performance on external datasets and different patient populations requires independent evaluation.
