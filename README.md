@@ -258,7 +258,7 @@ rescale = 1./255
 
 ## VGG16 Transfer Learning
 
-VGG16 is a deep convolutional neural network developed for image recognition tasks.
+**VGG16 is a deep convolutional neural network developed for image recognition tasks.**
 
 In this project, the pretrained VGG16 architecture is used as a feature extractor.
 
