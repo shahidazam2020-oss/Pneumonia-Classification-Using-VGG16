@@ -478,7 +478,7 @@ pip install tensorflow numpy matplotlib seaborn scikit-learn pandas jupyter
 
 ### 4. Download the Dataset
 
-Download the Chest X-Ray Images (Pneumonia) dataset from Kaggle.
+**Download the Chest X-Ray Images (Pneumonia) dataset from Kaggle.**
 
 <a href="https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia">
   <img src="https://img.shields.io/badge/DOWNLOAD-Kaggle_Dataset-20BEFF?style=for-the-badge&logo=kaggle" />
