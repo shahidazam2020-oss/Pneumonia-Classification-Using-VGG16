@@ -78,7 +78,7 @@ This project explores the application of **Deep Learning and Transfer Learning**
 
 # 🎯 Project Objectives
 
-The main objectives of this project are:
+**The main objectives of this project are:**
 
 - 🫁 Develop a deep learning framework for pneumonia image classification.
 - 🧠 Implement transfer learning using the pretrained VGG16 architecture.
