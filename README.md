@@ -581,7 +581,7 @@ Pneumonia-Classification-Using-VGG16/
 
 **The model is an experimental image classification system and is not intended to provide medical diagnoses, replace qualified healthcare professionals, or guide clinical treatment decisions.**
 
-Its predictions should not be used as a substitute for professional medical evaluation.
+**Its predictions should not be used as a substitute for professional medical evaluation.**
 
 ---
 
