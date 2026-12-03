@@ -215,7 +215,7 @@ Chest_X-Ray_Dataset/
 
 **Image preprocessing is an important stage in preparing medical images for deep learning.**
 
-The project applies the following preprocessing operations:
+**The project applies the following preprocessing operations:**
 
 ### 1. 📐 Image Resizing
 
