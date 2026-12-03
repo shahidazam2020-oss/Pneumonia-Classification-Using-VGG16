@@ -250,7 +250,7 @@ rescale = 1./255
 | ↔️ Horizontal Flip | Introduces horizontal image variations |
 | 📊 Rescaling | Normalizes pixel values |
 
-Validation and testing images are rescaled without applying training augmentation.
+**Validation and testing images are rescaled without applying training augmentation.**
 
 ---
 
