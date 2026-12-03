@@ -534,7 +534,7 @@ Pneumonia-Classification-Using-VGG16/
 └── 📘 README.md
 ```
 
-The notebook contains the data preprocessing, augmentation, VGG16 model implementation, training, evaluation, and visualization workflow.
+**The notebook contains the data preprocessing, augmentation, VGG16 model implementation, training, evaluation, and visualization workflow.**
 
 ---
 
