@@ -68,7 +68,7 @@ This project explores the application of **Deep Learning and Transfer Learning**
 
 **The project utilizes the VGG16 convolutional neural network pretrained on ImageNet as a feature extraction backbone.**
 
-A custom classification head is added to the pretrained architecture to perform binary image classification.
+**A custom classification head is added to the pretrained architecture to perform binary image classification.**
 
 The implementation covers image preprocessing, data augmentation, model development, training, validation, performance evaluation, and visualization.
 
