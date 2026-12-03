@@ -571,7 +571,7 @@ Pneumonia-Classification-Using-VGG16/
 - Documenting TensorFlow and Keras versions.
 - Reporting complete classification metrics.
 
-Reproducing identical results may require matching the original software environment and experimental settings.
+**Reproducing identical results may require matching the original software environment and experimental settings.**
 
 ---
 
