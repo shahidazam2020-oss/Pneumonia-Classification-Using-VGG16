@@ -432,7 +432,7 @@ The loss visualization helps evaluate how prediction errors change throughout tr
 
 ### 3. 🔥 Confusion Matrix
 
-The confusion matrix helps identify classification strengths and errors across both categories.
+**The confusion matrix helps identify classification strengths and errors across both categories.**
 
 ### 4. 🖼️ Sample Chest X-ray Images
 
