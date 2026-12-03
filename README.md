@@ -414,7 +414,7 @@ base_model.trainable = False
 - **False Positive:** Normal images incorrectly classified as Pneumonia.
 - **False Negative:** Pneumonia images incorrectly classified as Normal.
 
-False negatives are particularly important to examine in medical image classification because they represent pneumonia cases incorrectly classified as Normal.
+**False negatives are particularly important to examine in medical image classification because they represent pneumonia cases incorrectly classified as Normal.**
 
 ---
 
