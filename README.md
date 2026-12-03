@@ -260,7 +260,7 @@ rescale = 1./255
 
 **VGG16 is a deep convolutional neural network developed for image recognition tasks.**
 
-In this project, the pretrained VGG16 architecture is used as a feature extractor.
+**In this project, the pretrained VGG16 architecture is used as a feature extractor.**
 
 The original classification head is removed, and custom dense layers are introduced for binary classification.
 
