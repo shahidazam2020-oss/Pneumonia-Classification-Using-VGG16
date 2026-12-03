@@ -129,7 +129,7 @@ The project uses the **Chest X-Ray Images (Pneumonia)** dataset.
 
 ### 📁 Dataset Organization
 
-The dataset is organized into three main subsets:
+**The dataset is organized into three main subsets:**
 
 ```text
 Chest_X-Ray_Dataset/
