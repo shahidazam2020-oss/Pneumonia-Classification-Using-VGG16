@@ -420,7 +420,7 @@ base_model.trainable = False
 
 # 📈 Learning Curves & Visualization
 
-The project generates visualizations to examine model training and classification performance.
+**The project generates visualizations to examine model training and classification performance.**
 
 ### 1. 📉 Training and Validation Loss
 
