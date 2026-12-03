@@ -70,7 +70,7 @@ This project explores the application of **Deep Learning and Transfer Learning**
 
 **A custom classification head is added to the pretrained architecture to perform binary image classification.**
 
-The implementation covers image preprocessing, data augmentation, model development, training, validation, performance evaluation, and visualization.
+**The implementation covers image preprocessing, data augmentation, model development, training, validation, performance evaluation, and visualization.**
 
 > **Primary Objective:** Investigate the effectiveness of VGG16 transfer learning for automated chest X-ray image classification.
 
