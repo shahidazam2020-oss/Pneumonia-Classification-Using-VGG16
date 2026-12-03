@@ -161,7 +161,7 @@ Chest_X-Ray_Dataset/
 
 ### 🔗 Dataset Source
 
-The dataset can be accessed through Kaggle:
+**The dataset can be accessed through Kaggle:**
 
 <a href="https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia">
   <img src="https://img.shields.io/badge/Kaggle-Access_Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
