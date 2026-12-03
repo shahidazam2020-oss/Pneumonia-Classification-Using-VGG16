@@ -560,7 +560,7 @@ Pneumonia-Classification-Using-VGG16/
 
 # 🔁 Reproducibility & Research Transparency
 
-This repository provides a Jupyter Notebook containing the implementation and experimental workflow.
+**This repository provides a Jupyter Notebook containing the implementation and experimental workflow.**
 
 For reproducible experimentation, researchers should consider:
 
