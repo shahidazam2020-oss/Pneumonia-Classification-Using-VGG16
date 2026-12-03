@@ -229,7 +229,7 @@ All images are resized to:
 
 ### 2. 🔢 Image Normalization
 
-Pixel values are normalized using:
+**Pixel values are normalized using:**
 
 ```python
 rescale = 1./255
