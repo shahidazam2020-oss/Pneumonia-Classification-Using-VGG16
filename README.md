@@ -484,7 +484,7 @@ pip install tensorflow numpy matplotlib seaborn scikit-learn pandas jupyter
   <img src="https://img.shields.io/badge/DOWNLOAD-Kaggle_Dataset-20BEFF?style=for-the-badge&logo=kaggle" />
 </a>
 
-Organize the dataset into the training, validation, and testing directories described above.
+**Organize the dataset into the training, validation, and testing directories described above.**
 
 ### 5. Launch Jupyter Notebook
 
