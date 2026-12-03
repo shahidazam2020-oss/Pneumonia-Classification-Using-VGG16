@@ -424,7 +424,7 @@ base_model.trainable = False
 
 ### 1. 📉 Training and Validation Loss
 
-The loss visualization helps evaluate how prediction errors change throughout training.
+**The loss visualization helps evaluate how prediction errors change throughout training.**
 
 ### 2. 📈 Training and Validation Accuracy
 
