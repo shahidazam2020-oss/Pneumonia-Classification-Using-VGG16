@@ -355,7 +355,7 @@ base_model.trainable = False
 
 **Training and Validation Loss**
 
-Evaluates how the model's prediction error changes throughout training.
+**Evaluates how the model's prediction error changes throughout training.**
 
 **Training and Validation Accuracy**
 
