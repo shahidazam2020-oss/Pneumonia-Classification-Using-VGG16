@@ -456,7 +456,7 @@ Example:
 
 # 🚀 Installation & Execution
 
-Follow these steps to run the project locally.
+**Follow these steps to run the project locally.**
 
 ### 1. Clone the Repository
 
