@@ -428,7 +428,7 @@ The loss visualization helps evaluate how prediction errors change throughout tr
 
 ### 2. 📈 Training and Validation Accuracy
 
-The accuracy visualization provides insight into the model's learning behavior.
+**The accuracy visualization provides insight into the model's learning behavior.**
 
 ### 3. 🔥 Confusion Matrix
 
