@@ -276,7 +276,7 @@ base_model = VGG16(
 base_model.trainable = False
 ```
 
-The pretrained convolutional layers are frozen during training.
+**The pretrained convolutional layers are frozen during training.**
 
 ### 🏗️ Custom Classification Architecture
 
