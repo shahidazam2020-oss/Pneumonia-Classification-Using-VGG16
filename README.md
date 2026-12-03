@@ -335,7 +335,7 @@ base_model.trainable = False
 
 # ⚙️ Model Training
 
-The VGG16-based classification model is trained using the prepared chest X-ray training dataset.
+**The VGG16-based classification model is trained using the prepared chest X-ray training dataset.**
 
 Training and validation performance are monitored throughout the learning process.
 
