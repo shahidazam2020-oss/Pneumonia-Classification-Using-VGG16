@@ -235,7 +235,7 @@ Pixel values are normalized using:
 rescale = 1./255
 ```
 
-This converts pixel values from the original range of 0–255 to a normalized range of 0–1.
+**This converts pixel values from the original range of 0–255 to a normalized range of 0–1.**
 
 ### 3. 🔄 Data Augmentation
 
