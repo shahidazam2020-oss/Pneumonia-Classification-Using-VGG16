@@ -500,7 +500,7 @@ Open:
 Pneumonia Classiifcation.ipynb
 ```
 
-Execute the notebook cells sequentially to perform preprocessing, model training, validation, and evaluation.
+**Execute the notebook cells sequentially to perform preprocessing, model training, validation, and evaluation.**
 
 ---
 
