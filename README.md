@@ -239,7 +239,7 @@ rescale = 1./255
 
 ### 3. 🔄 Data Augmentation
 
-Data augmentation is applied to the training dataset to introduce image variations.
+**Data augmentation is applied to the training dataset to introduce image variations.**
 
 The implemented augmentation techniques include:
 
