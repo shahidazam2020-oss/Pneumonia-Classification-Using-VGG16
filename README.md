@@ -120,7 +120,7 @@ The main objectives of this project are:
 
 The project uses the **Chest X-Ray Images (Pneumonia)** dataset.
 
-The dataset contains chest X-ray images categorized into two classes:
+**The dataset contains chest X-ray images categorized into two classes:**
 
 | Category | Description |
 |:---|:---|
