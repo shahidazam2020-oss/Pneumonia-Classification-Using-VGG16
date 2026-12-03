@@ -396,7 +396,7 @@ base_model.trainable = False
 
 # 🔥 Confusion Matrix
 
-A confusion matrix is used to examine the classification performance of the model.
+**A confusion matrix is used to examine the classification performance of the model.**
 
 It provides information about correctly and incorrectly classified chest X-ray images.
 
