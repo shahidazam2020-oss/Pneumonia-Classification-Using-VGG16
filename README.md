@@ -171,7 +171,7 @@ Chest_X-Ray_Dataset/
 
 # 🔬 Methodology
 
-The project follows a structured deep learning workflow.
+**The project follows a structured deep learning workflow.**
 
 ### 🧭 Complete Project Workflow
 
