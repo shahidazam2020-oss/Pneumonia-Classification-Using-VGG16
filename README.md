@@ -436,7 +436,7 @@ base_model.trainable = False
 
 ### 4. 🖼️ Sample Chest X-ray Images
 
-Sample images can be used to inspect the dataset and verify image labeling.
+**Sample images can be used to inspect the dataset and verify image labeling.**
 
 > **Visualization tip:** Add your actual generated plots to a `results/` directory and embed them below when available.
 
