@@ -59,7 +59,7 @@
 
 # 📌 Project Overview
 
-Pneumonia is a respiratory infection that affects the lungs and can cause serious health complications.
+**Pneumonia is a respiratory infection that affects the lungs and can cause serious health complications.**
 
 This project explores the application of **Deep Learning and Transfer Learning** for classifying chest X-ray images into two categories:
 
