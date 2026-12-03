@@ -690,7 +690,7 @@ MS Computer Science — Artificial Intelligence Specialization
 - 💡 Suggest improvements.
 - 🤝 Contribute to future development.
 
-Your support and feedback are appreciated!
+**Your support and feedback are appreciated!**
 
 ---
 
