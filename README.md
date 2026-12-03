@@ -682,7 +682,7 @@ MS Computer Science — Artificial Intelligence Specialization
 
 # ⭐ Support This Project
 
-If you find this project useful for your learning, research, or professional development:
+**If you find this project useful for your learning, research, or professional development:**
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
