@@ -587,7 +587,7 @@ Pneumonia-Classification-Using-VGG16/
 
 # 🚀 Future Improvements
 
-Potential directions for further development include:
+**Potential directions for further development include:**
 
 - [ ] 🧠 Fine-tuning pretrained VGG16 layers.
 - [ ] 🔬 Comparing multiple CNN architectures.
