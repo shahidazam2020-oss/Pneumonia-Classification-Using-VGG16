@@ -562,7 +562,7 @@ Pneumonia-Classification-Using-VGG16/
 
 **This repository provides a Jupyter Notebook containing the implementation and experimental workflow.**
 
-For reproducible experimentation, researchers should consider:
+**For reproducible experimentation, researchers should consider:**
 
 - Using the same dataset version.
 - Maintaining consistent image preprocessing.
