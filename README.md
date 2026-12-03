@@ -66,7 +66,7 @@ This project explores the application of **Deep Learning and Transfer Learning**
 - 🟢 **Normal:** Chest X-ray images representing the Normal class.
 - 🔴 **Pneumonia:** Chest X-ray images representing the Pneumonia class.
 
-The project utilizes the VGG16 convolutional neural network pretrained on ImageNet as a feature extraction backbone.
+**The project utilizes the VGG16 convolutional neural network pretrained on ImageNet as a feature extraction backbone.**
 
 A custom classification head is added to the pretrained architecture to perform binary image classification.
 
