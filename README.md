@@ -225,7 +225,7 @@ All images are resized to:
 224 × 224 × 3
 ```
 
-This input dimension is compatible with the VGG16 architecture.
+**This input dimension is compatible with the VGG16 architecture.**
 
 ### 2. 🔢 Image Normalization
 
