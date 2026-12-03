@@ -640,7 +640,7 @@ MS Computer Science — Artificial Intelligence Specialization
 
 **Contributions, suggestions, and constructive feedback are welcome.**
 
-If you would like to improve this project:
+**If you would like to improve this project:**
 
 1. Fork the repository.
 2. Create a new branch.
