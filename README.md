@@ -616,7 +616,7 @@ I am interested in developing intelligent systems and exploring practical applic
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning`  · `Healthcare AI` · `Predictive Modeling`
+`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning`  · `Healthcare AI` · `Predictive Modeling` · `Explainable AI`
 
 ### 🌐 Connect With Me
 
