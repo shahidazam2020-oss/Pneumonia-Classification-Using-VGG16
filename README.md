@@ -610,9 +610,12 @@ Pneumonia-Classification-Using-VGG16/
 
 MS Computer Science — Artificial Intelligence Specialization
 
-**Institute of Management Sciences, Peshawar, Pakistan**
+Institute of Management Sciences, Peshawar, Pakistan
 
-**I am interested in developing intelligent systems and exploring practical applications of Artificial Intelligence, Deep Learning, Computer Vision, and Machine Learning.**
+I am interested in developing intelligent systems and exploring practical applications of Artificial Intelligence, Deep Learning, Computer Vision, and Machine Learning.
+
+### 🔬 Research Interests
+
 
 ### 🌐 Connect With Me
 
