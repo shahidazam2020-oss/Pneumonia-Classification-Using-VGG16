@@ -616,7 +616,7 @@ I am interested in developing intelligent systems and exploring practical applic
 
 ### 🔬 Research Interests
 
-`Artificial Intelligence`
+`Artificial Intelligence`  · `Machine Learning`
 
 ### 🌐 Connect With Me
 
