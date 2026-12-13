@@ -1,18 +1,3 @@
-<p align="center">
-
- <a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=social&cacheSeconds=60" alt="GitHub Stars">
-  </a>
- <a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=social&cacheSeconds=60" alt="GitHub Forks">
-  </a>
-<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?display_timestamp=committer&style=flat-square" alt="Last Commit">
-  </a>
-
-  </p>
-
----
 <div align="center">
 
 # 🫁 Pneumonia Classification Using VGG16
@@ -20,119 +5,143 @@
 ### Deep Learning • Transfer Learning • Medical Image Classification
 
 <p>
-  <img src="https://img.shields.io/badge/Deep%20Learning-VGG16-blue?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-Medical%20AI-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Framework-TensorFlow-orange?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Keras-Neural%20Networks-red?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/VGG16-Transfer%20Learning-purple?style=for-the-badge" alt="VGG16">
 </p>
 
-<br>
+<p>
+  <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=flat-square&logo=github&color=yellow" alt="Stars">
+  <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=flat-square&logo=github" alt="Forks">
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=flat-square&logo=git" alt="Last Commit">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16?style=flat-square&logo=github" alt="Repository Size">
+</p>
+
+<p>
+  <b>Classifying Chest X-Ray Images into Normal and Pneumonia Categories Using VGG16 Transfer Learning</b>
+</p>
 
 <a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16">
-  <img src="https://img.shields.io/badge/📂_EXPLORE-GitHub_Repository-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repository">
 </a>
-
-<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/issues">
-  <img src="https://img.shields.io/badge/🐛_REPORT-Open_an_Issue-red?style=for-the-badge&logo=github" />
+<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/blob/master/Pneumonia%20Classiifcation.ipynb">
+  <img src="https://img.shields.io/badge/View%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="View Notebook">
 </a>
-
-<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16">
-  <img src="https://img.shields.io/badge/⭐_SUPPORT-Star_Repository-yellow?style=for-the-badge&logo=github" />
-</a>
-
-<br><br>
-
-**An AI-powered image classification project leveraging VGG16 transfer learning to distinguish between Normal and Pneumonia chest X-ray images.**
-
-<br>
-
-[Overview](#-project-overview) •
-[Architecture](#-model-architecture) •
-[Dataset](#-dataset-overview) •
-[Methodology](#-methodology) •
-[Results](#-model-evaluation--results) •
-[Installation](#-installation--execution)
 
 </div>
 
 ---
 
-# 📌 Project Overview
+## 📌 Table of Contents
 
-**Pneumonia is a respiratory infection that affects the lungs and can cause serious health complications.**
-
-This project explores the application of **Deep Learning and Transfer Learning** for classifying chest X-ray images into two categories:
-
-- 🟢 **Normal:** Chest X-ray images representing the Normal class.
-- 🔴 **Pneumonia:** Chest X-ray images representing the Pneumonia class.
-
-**The project utilizes the VGG16 convolutional neural network pretrained on ImageNet as a feature extraction backbone.**
-
-**A custom classification head is added to the pretrained architecture to perform binary image classification.**
-
-**The implementation covers image preprocessing, data augmentation, model development, training, validation, performance evaluation, and visualization.**
-
-> **Primary Objective:** Investigate the effectiveness of VGG16 transfer learning for automated chest X-ray image classification.
-
----
-
-# 🎯 Project Objectives
-
-**The main objectives of this project are:**
-
-- 🫁 Develop a deep learning framework for pneumonia image classification.
-- 🧠 Implement transfer learning using the pretrained VGG16 architecture.
-- 🖼️ Prepare chest X-ray images for deep learning.
-- 🔄 Apply data augmentation to improve model generalization.
-- ⚙️ Develop a custom binary classification head.
-- 📈 Monitor training and validation performance.
-- 📊 Evaluate classification performance using multiple metrics.
-- 🔍 Analyze model predictions through a confusion matrix.
-- 📋 Generate a detailed classification report.
-
----
-
-# 📊 Project Dashboard
-
-<div align="center">
-
-| Project Attribute | Details |
-|:---|:---|
-| 🫁 Project | Pneumonia Classification |
-| 🧠 Architecture | VGG16 |
-| 🔬 Learning Approach | Transfer Learning |
-| 🖼️ Input Type | Chest X-ray Images |
-| 🎯 Classification | Binary Classification |
-| 🟢 Class 1 | Normal |
-| 🔴 Class 2 | Pneumonia |
-| 📐 Input Dimensions | 224 × 224 × 3 |
-| ⚙️ Optimizer | Adam |
-| 📉 Loss Function | Binary Cross-Entropy |
-| 🔄 Training Epochs | 30 |
-| 📦 Batch Size | 32 |
-| 💻 Framework | TensorFlow / Keras |
-
-</div>
+- [📖 Project Overview](#-project-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Key Features](#-key-features)
+- [📂 Dataset Description](#-dataset-description)
+- [🔍 Exploratory Data Visualization](#-exploratory-data-visualization)
+- [⚙️ Data Preprocessing](#️-data-preprocessing)
+- [🔄 Data Augmentation](#-data-augmentation)
+- [🧠 VGG16 Model Architecture](#-vgg16-model-architecture)
+- [📊 Model Configuration](#-model-configuration)
+- [🔬 Training Methodology](#-training-methodology)
+- [📈 Training and Validation Analysis](#-training-and-validation-analysis)
+- [🧪 Model Evaluation](#-model-evaluation)
+- [🔥 Confusion Matrix](#-confusion-matrix)
+- [📋 Classification Report](#-classification-report)
+- [🔮 Model Predictions](#-model-predictions)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [🔄 Complete Project Workflow](#-complete-project-workflow)
+- [🏗️ Project Architecture](#️-project-architecture)
+- [🚀 Installation and Setup](#-installation-and-setup)
+- [▶️ How to Run](#️-how-to-run)
+- [📁 Repository Structure](#-repository-structure)
+- [📊 Results Dashboard](#-results-dashboard)
+- [💡 Learning Outcomes](#-learning-outcomes)
+- [⚠️ Limitations and Considerations](#️-limitations-and-considerations)
+- [🛣️ Future Improvements](#️-future-improvements)
+- [🤝 Contributing](#-contributing)
+- [📚 References](#-references)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [📬 Connect With Me](#-connect-with-me)
+- [⭐ Support This Project](#-support-this-project)
 
 ---
 
-# 📂 Dataset Overview
+## 📖 Project Overview
 
-The project uses the **Chest X-Ray Images (Pneumonia)** dataset.
+**Pneumonia Classification Using VGG16** is a deep learning project that applies transfer learning to classify chest X-ray images into two categories:
 
-**The dataset contains chest X-ray images categorized into two classes:**
+- 🟢 **Normal:** Chest X-ray images belonging to the Normal class.
+- 🔴 **Pneumonia:** Chest X-ray images belonging to the Pneumonia class.
 
-| Category | Description |
-|:---|:---|
-| 🟢 NORMAL | Images belonging to the Normal category |
-| 🔴 PNEUMONIA | Images belonging to the Pneumonia category |
+The project uses the **VGG16 convolutional neural network (CNN)** with pretrained ImageNet weights as a feature extraction backbone. Additional fully connected layers are added to perform binary classification.
 
-### 📁 Dataset Organization
+The implementation uses Python, TensorFlow, and Keras to build, train, validate, and evaluate the model.
 
-**The dataset is organized into three main subsets:**
+The project demonstrates how pretrained convolutional neural networks can be adapted to medical image classification tasks.
+
+### 🎯 Main Goal
+
+To develop an educational deep learning pipeline that learns visual patterns from chest X-ray images and predicts whether an image belongs to the Normal or Pneumonia category.
+
+---
+
+## 🎯 Project Objectives
+
+The primary objectives of this project are:
+
+1. Understand the application of deep learning in medical image classification.
+2. Explore and visualize chest X-ray image datasets.
+3. Perform image preprocessing and normalization.
+4. Apply data augmentation to training images.
+5. Implement transfer learning using pretrained VGG16.
+6. Build custom classification layers.
+7. Train and validate a binary image classification model.
+8. Evaluate model performance using test data.
+9. Analyze training and validation accuracy and loss.
+10. Generate confusion matrices and classification reports.
+11. Understand the practical workflow of CNN-based image classification.
+
+---
+
+## ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| 🫁 Binary Classification | Classifies images as Normal or Pneumonia |
+| 🧠 VGG16 Architecture | Uses pretrained VGG16 as a feature extractor |
+| 🔄 Transfer Learning | Reuses ImageNet pretrained weights |
+| 🖼️ Image Preprocessing | Resizes images to 224 × 224 |
+| 📐 Normalization | Scales pixel values between 0 and 1 |
+| 🔀 Data Augmentation | Applies rotation, zoom, and horizontal flipping |
+| 📊 Dataset Visualization | Displays sample chest X-ray images |
+| 🏋️ Model Training | Trains the custom classification layers |
+| 📈 Learning Curves | Analyzes training and validation performance |
+| 🧪 Model Evaluation | Evaluates the model on test data |
+| 🔥 Confusion Matrix | Examines correct and incorrect predictions |
+| 📋 Classification Report | Reports precision, recall, F1-score, and support |
+| 🔮 Predictions | Generates Normal/Pneumonia predictions |
+
+---
+
+## 📂 Dataset Description
+
+The project uses the **Chest X-Ray Pneumonia Dataset**, containing chest X-ray images organized into two classes.
+
+### Dataset Categories
+
+| Class | Description | Label |
+|---|---|---|
+| Normal | Chest X-ray images categorized as normal | 0 |
+| Pneumonia | Chest X-ray images categorized as pneumonia | 1 |
+
+### Dataset Organization
+
+The dataset is divided into three subsets:
 
 ```text
-Chest_X-Ray_Dataset/
+Chest-X-Ray-Dataset/
 │
 ├── train/
 │   ├── NORMAL/
@@ -147,124 +156,125 @@ Chest_X-Ray_Dataset/
     └── PNEUMONIA/
 ```
 
-### 📐 Image Specifications
+### Image Input Configuration
 
 | Parameter | Configuration |
-|:---|:---|
-| Image Type | Chest X-ray |
-| Image Format | JPEG |
-| Input Width | 224 Pixels |
-| Input Height | 224 Pixels |
+|---|---|
+| Image Type | Chest X-Ray |
+| Image Size | 224 × 224 |
 | Color Channels | 3 |
-| Model Input | 224 × 224 × 3 |
-| Classification Classes | 2 |
+| Input Shape | (224, 224, 3) |
+| Classification Type | Binary |
+| Classes | Normal, Pneumonia |
 
-### 🔗 Dataset Source
-
-**The dataset can be accessed through Kaggle:**
-
-<a href="https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia">
-  <img src="https://img.shields.io/badge/Kaggle-Access_Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-</a>
+**Dataset Note:** The dataset is not listed among the repository's current files. Download and configure it separately before running the notebook.
 
 ---
 
-# 🔬 Methodology
+## 🔍 Exploratory Data Visualization
 
-**The project follows a structured deep learning workflow.**
+Before model training, sample images are displayed to understand the dataset and verify that images are loaded correctly.
 
-### 🧭 Complete Project Workflow
+The visualization helps with:
+
+- Understanding image characteristics.
+- Identifying the two classification categories.
+- Checking image dimensions and appearance.
+- Observing visual differences between sample images.
+- Confirming that the dataset is loaded correctly.
+
+### Sample Image Categories
 
 ```text
-             🖼️ CHEST X-RAY DATASET
-                       |
-                       ▼
-               📂 DATA LOADING
-                       |
-                       ▼
-              🧹 IMAGE PREPROCESSING
-                       |
-                       ▼
-              🔄 DATA AUGMENTATION
-                       |
-                       ▼
-             🧠 PRETRAINED VGG16
-                       |
-                       ▼
-              ⚙️ CUSTOM CLASSIFIER
-                       |
-                       ▼
-                🤖 MODEL TRAINING
-                       |
-                       ▼
-              📈 MODEL VALIDATION
-                       |
-                       ▼
-               🧪 MODEL TESTING
-                       |
-                       ▼
-             📊 PERFORMANCE ANALYSIS
-                       |
-                       ▼
-              🏆 FINAL PREDICTIONS
+       CHEST X-RAY CLASSIFICATION
+
+     ┌─────────────────────────────┐
+     │                             │
+     │       NORMAL IMAGE          │
+     │                             │
+     └─────────────────────────────┘
+
+     ┌─────────────────────────────┐
+     │                             │
+     │      PNEUMONIA IMAGE        │
+     │                             │
+     └─────────────────────────────┘
 ```
 
 ---
 
-# 🧹 Image Preprocessing
+## ⚙️ Data Preprocessing
 
-**Image preprocessing is an important stage in preparing medical images for deep learning.**
+Image preprocessing prepares the chest X-ray images for the VGG16 architecture.
 
-**The project applies the following preprocessing operations:**
+### 1. Image Resizing
 
-### 1. 📐 Image Resizing
-
-All images are resized to:
+All input images are resized to:
 
 ```python
-224 × 224 × 3
+target_size = (224, 224)
 ```
 
-**This input dimension is compatible with the VGG16 architecture.**
+### 2. Image Normalization
 
-### 2. 🔢 Image Normalization
-
-**Pixel values are normalized using:**
+Pixel values are normalized by dividing them by 255.
 
 ```python
-rescale = 1./255
+rescale = 1.0 / 255
 ```
 
-**This converts pixel values from the original range of 0–255 to a normalized range of 0–1.**
+This transforms pixel values from:
 
-### 3. 🔄 Data Augmentation
+```text
+Original Range:    0 – 255
+Normalized Range:  0 – 1
+```
 
-**Data augmentation is applied to the training dataset to introduce image variations.**
+### 3. Dataset Preparation
 
-**The implemented augmentation techniques include:**
+The images are loaded into training, validation, and testing generators.
+
+- Training data is used to train the model.
+- Validation data is used to monitor performance during training.
+- Testing data is used for final evaluation.
+
+---
+
+## 🔄 Data Augmentation
+
+Data augmentation introduces variations into training images to help the model generalize to different image appearances.
+
+The project applies the following augmentation techniques:
 
 | Technique | Purpose |
-|:---|:---|
-| 🔄 Rotation | Introduces rotational variations |
-| 🔍 Zoom | Introduces scale variations |
-| ↔️ Horizontal Flip | Introduces horizontal image variations |
-| 📊 Rescaling | Normalizes pixel values |
+|---|---|
+| Rotation | Introduces variations in image orientation |
+| Zoom | Simulates different image scales |
+| Horizontal Flipping | Adds horizontally flipped image variations |
+| Rescaling | Normalizes pixel values |
 
-**Validation and testing images are rescaled without applying training augmentation.**
+### Augmentation Workflow
+
+```mermaid
+flowchart TD
+    A[Original Chest X-Ray] --> B[Image Resizing]
+    B --> C[Rotation]
+    C --> D[Zoom]
+    D --> E[Horizontal Flip]
+    E --> F[Normalized Training Image]
+```
+
+**Important:** Augmentation is applied to training images. Validation and testing images are rescaled without the training augmentation transformations.
 
 ---
 
-# 🧠 Model Architecture
+## 🧠 VGG16 Model Architecture
 
-## VGG16 Transfer Learning
+The project uses **VGG16**, a deep convolutional neural network pretrained on ImageNet.
 
-**VGG16 is a deep convolutional neural network developed for image recognition tasks.**
+Instead of using the original VGG16 classification head, the project removes the top classification layers and adds custom layers for binary classification.
 
-**In this project, the pretrained VGG16 architecture is used as a feature extractor.**
-
-**The original classification head is removed, and custom dense layers are introduced for binary classification.**
-
-### ⚙️ Pretrained Model Configuration
+### Architecture Configuration
 
 ```python
 base_model = VGG16(
@@ -276,187 +286,368 @@ base_model = VGG16(
 base_model.trainable = False
 ```
 
-**The pretrained convolutional layers are frozen during training.**
+The pretrained VGG16 layers are frozen during training.
 
-### 🏗️ Custom Classification Architecture
+### Custom Classification Architecture
 
-```text
-          INPUT IMAGE
-        224 × 224 × 3
-                |
-                ▼
-       PRETRAINED VGG16
-        FEATURE EXTRACTOR
-                |
-                ▼
-          FLATTEN LAYER
-                |
-                ▼
-       DENSE LAYER (512)
-           ReLU
-                |
-                ▼
-        DROPOUT LAYER
-             0.5
-                |
-                ▼
-       OUTPUT LAYER (1)
-            Sigmoid
-                |
-                ▼
-       BINARY CLASSIFICATION
-                |
-          ┌─────┴─────┐
-          ▼           ▼
-        NORMAL     PNEUMONIA
+```mermaid
+flowchart TD
+    A[Input Chest X-Ray<br/>224 × 224 × 3]
+    B[VGG16 Pretrained Model]
+    C[Feature Extraction]
+    D[Flatten Layer]
+    E[Dense Layer<br/>512 Neurons]
+    F[ReLU Activation]
+    G[Dropout<br/>0.5]
+    H[Output Dense Layer<br/>1 Neuron]
+    I[Sigmoid Activation]
+    J[Binary Prediction]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    I --> J
 ```
 
-### 📋 Model Configuration
+### Layer Description
+
+| Layer | Function |
+|---|---|
+| Input Layer | Receives 224 × 224 × 3 images |
+| VGG16 | Extracts pretrained visual features |
+| Flatten | Converts feature maps into a vector |
+| Dense (512) | Learns classification patterns |
+| ReLU | Introduces non-linearity |
+| Dropout (0.5) | Helps reduce overfitting |
+| Dense (1) | Produces one output value |
+| Sigmoid | Converts output into a probability |
+
+### Classification Output
+
+The final sigmoid layer produces a probability between 0 and 1.
+
+```text
+0 → Normal
+1 → Pneumonia
+```
+
+A threshold of 0.5 is used to determine the predicted class.
+
+---
+
+## 📊 Model Configuration
+
+The following configuration is used in the project:
 
 | Parameter | Value |
-|:---|:---|
-| Base Architecture | VGG16 |
+|---|---|
+| Model Architecture | VGG16 |
 | Pretrained Weights | ImageNet |
 | Include Top | False |
-| Input Shape | 224 × 224 × 3 |
-| Feature Extractor | Frozen VGG16 |
-| Dense Neurons | 512 |
+| Input Dimensions | 224 × 224 × 3 |
+| Base Model Training | Frozen |
+| Hidden Dense Neurons | 512 |
 | Hidden Activation | ReLU |
-| Dropout | 0.5 |
+| Dropout Rate | 0.5 |
 | Output Neurons | 1 |
 | Output Activation | Sigmoid |
 | Optimizer | Adam |
 | Learning Rate | 0.0001 |
 | Loss Function | Binary Cross-Entropy |
-| Training Epochs | 30 |
+| Epochs | 30 |
 | Batch Size | 32 |
 
 ---
 
-# ⚙️ Model Training
+## 🔬 Training Methodology
 
-**The VGG16-based classification model is trained using the prepared chest X-ray training dataset.**
+The model follows a transfer learning approach.
 
-**Training and validation performance are monitored throughout the learning process.**
+### Training Process
 
-### 🎯 Training Configuration
+1. Load the pretrained VGG16 architecture.
+2. Initialize the model using ImageNet weights.
+3. Remove the original classification head.
+4. Freeze the pretrained base model.
+5. Add custom dense classification layers.
+6. Configure the Adam optimizer.
+7. Use binary cross-entropy as the loss function.
+8. Train the model using the training dataset.
+9. Monitor model performance using validation data.
+10. Evaluate the trained model using the test dataset.
 
-- Pretrained ImageNet weights.
-- Frozen VGG16 feature extraction layers.
-- Custom dense classification head.
-- Adam optimizer.
-- Binary cross-entropy loss.
-- Batch size of 32.
-- Maximum of 30 training epochs.
+### Training Configuration
 
-### 📈 Training Monitoring
+```python
+optimizer = Adam(learning_rate=0.0001)
 
-**Two important performance indicators are monitored:**
+loss = 'binary_crossentropy'
 
-**Training and Validation Loss**
+epochs = 30
 
-**Evaluates how the model's prediction error changes throughout training.**
-
-**Training and Validation Accuracy**
-
-**Compares classification accuracy across training and validation datasets.**
-
----
-
-# 📊 Model Evaluation & Results
-
-**After training, the model is evaluated using the independent test dataset.**
-
-**The evaluation process includes:**
-
-| Metric | Purpose |
-|:---|:---|
-| 🎯 Test Accuracy | Overall classification correctness |
-| 📉 Test Loss | Prediction error |
-| 🔍 Precision | Reliability of positive predictions |
-| ❤️ Recall | Identification of actual positive cases |
-| ⚖️ F1-Score | Balance between precision and recall |
-| 🧩 Confusion Matrix | Classification error analysis |
-
-### 🏆 Performance Results
-
-| Evaluation Metric | Result |
-|:---|:---|
-| Test Accuracy | Add actual result |
-| Test Loss | Add actual result |
-| Normal Precision | Add actual result |
-| Normal Recall | Add actual result |
-| Pneumonia Precision | Add actual result |
-| Pneumonia Recall | Add actual result |
-| Overall F1-Score | Add actual result |
-
-> **Note:** Replace the placeholders with actual results generated by your notebook. No unverified accuracy or performance claims are reported here.
-
----
-
-# 🔥 Confusion Matrix
-
-**A confusion matrix is used to examine the classification performance of the model.**
-
-**It provides information about correctly and incorrectly classified chest X-ray images.**
-
-### 🧩 Confusion Matrix Structure
-
-| Actual / Predicted | Normal | Pneumonia |
-|:---|:---:|:---:|
-| Normal | True Negative (TN) | False Positive (FP) |
-| Pneumonia | False Negative (FN) | True Positive (TP) |
-
-### 📌 Interpretation
-
-- **True Negative:** Normal images correctly classified as Normal.
-- **True Positive:** Pneumonia images correctly classified as Pneumonia.
-- **False Positive:** Normal images incorrectly classified as Pneumonia.
-- **False Negative:** Pneumonia images incorrectly classified as Normal.
-
-**False negatives are particularly important to examine in medical image classification because they represent pneumonia cases incorrectly classified as Normal.**
-
----
-
-# 📈 Learning Curves & Visualization
-
-**The project generates visualizations to examine model training and classification performance.**
-
-### 1. 📉 Training and Validation Loss
-
-**The loss visualization helps evaluate how prediction errors change throughout training.**
-
-### 2. 📈 Training and Validation Accuracy
-
-**The accuracy visualization provides insight into the model's learning behavior.**
-
-### 3. 🔥 Confusion Matrix
-
-**The confusion matrix helps identify classification strengths and errors across both categories.**
-
-### 4. 🖼️ Sample Chest X-ray Images
-
-**Sample images can be used to inspect the dataset and verify image labeling.**
-
-> **Visualization tip:** Add your actual generated plots to a `results/` directory and embed them below when available.
-
-Example:
-
-```markdown
-![Training and Validation Loss](results/training_loss.png)
-
-![Training and Validation Accuracy](results/training_accuracy.png)
-
-![Confusion Matrix](results/confusion_matrix.png)
-
-![Sample Chest X-ray Images](results/sample_images.png)
+batch_size = 32
 ```
 
 ---
 
-# 🚀 Installation & Execution
+## 📈 Training and Validation Analysis
 
-**Follow these steps to run the project locally.**
+Learning curves help visualize how the model performs throughout training.
+
+The project generates training and validation accuracy and loss graphs.
+
+### 1. Training and Validation Accuracy
+
+Accuracy measures the proportion of correctly classified images.
+
+The accuracy graph helps identify:
+
+- Improvement in training performance.
+- Changes in validation performance.
+- Potential overfitting.
+- Differences between training and validation accuracy.
+
+### 2. Training and Validation Loss
+
+Loss measures the error between the model's predictions and actual labels.
+
+The loss graph helps understand:
+
+- Model convergence.
+- Training stability.
+- Validation performance.
+- Potential overfitting.
+
+### Learning Curve Interpretation
+
+```mermaid
+flowchart TD
+    A[Model Training] --> B[Training Accuracy]
+    A --> C[Training Loss]
+    A --> D[Validation Accuracy]
+    A --> E[Validation Loss]
+
+    B --> F[Learning Curve Analysis]
+    C --> F
+    D --> F
+    E --> F
+
+    F --> G[Performance Interpretation]
+```
+
+---
+
+## 🧪 Model Evaluation
+
+After training, the model is evaluated using the independent test dataset.
+
+The project calculates:
+
+- Test Loss
+- Test Accuracy
+
+### Evaluation Code
+
+```python
+test_loss, test_acc = model.evaluate(test_generator)
+
+print(f"Test Accuracy: {test_acc:.2f}")
+```
+
+### Evaluation Objectives
+
+- Measure classification performance on unseen test images.
+- Examine model generalization.
+- Understand the difference between training and testing performance.
+- Identify possible classification errors.
+
+**Note:** Actual test results should be added after executing the notebook. No accuracy value is assumed or fabricated in this README.
+
+---
+
+## 🔥 Confusion Matrix
+
+A confusion matrix provides a detailed overview of classification performance.
+
+It compares actual labels with predicted labels.
+
+### Confusion Matrix Structure
+
+| Actual / Predicted | Normal | Pneumonia |
+|---|---:|---:|
+| Normal | True Negative (TN) | False Positive (FP) |
+| Pneumonia | False Negative (FN) | True Positive (TP) |
+
+### Understanding the Results
+
+- **True Negative:** A Normal image correctly classified as Normal.
+- **True Positive:** A Pneumonia image correctly classified as Pneumonia.
+- **False Positive:** A Normal image incorrectly classified as Pneumonia.
+- **False Negative:** A Pneumonia image incorrectly classified as Normal.
+
+False negatives are particularly important to examine in medical image classification because they represent pneumonia cases predicted as Normal.
+
+---
+
+## 📋 Classification Report
+
+The project generates a classification report using Scikit-learn.
+
+### Evaluation Metrics
+
+| Metric | Description |
+|---|---|
+| Precision | Proportion of predicted positive cases that are correct |
+| Recall | Proportion of actual positive cases correctly identified |
+| F1-Score | Harmonic mean of precision and recall |
+| Support | Number of actual samples in each class |
+
+### Classification Report Code
+
+```python
+from sklearn.metrics import classification_report
+
+report = classification_report(
+    true_labels,
+    predicted_labels,
+    target_names=['Normal', 'Pneumonia']
+)
+
+print(report)
+```
+
+### Why These Metrics Matter
+
+Accuracy alone may not provide sufficient information about a medical image classifier.
+
+Precision, recall, and F1-score provide additional insight into the model's ability to distinguish between the two classes.
+
+---
+
+## 🔮 Model Predictions
+
+The trained model generates probabilities for input chest X-ray images.
+
+### Prediction Logic
+
+```python
+predicted_labels = (predictions > 0.5).astype(int)
+```
+
+### Output Interpretation
+
+| Predicted Value | Classification |
+|---|---|
+| 0 | Normal |
+| 1 | Pneumonia |
+
+The model uses a threshold of 0.5 to convert predicted probabilities into binary labels.
+
+**Example:**
+
+```text
+Model Probability: 0.82
+Classification: Pneumonia
+
+Model Probability: 0.21
+Classification: Normal
+```
+
+These are illustrative examples, not measured outputs from the repository.
+
+---
+
+## 🛠️ Technology Stack
+
+The project uses the following technologies and libraries:
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| TensorFlow | Deep learning framework |
+| Keras | Neural network development |
+| VGG16 | Pretrained CNN architecture |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Classification metrics |
+| Jupyter Notebook | Interactive development |
+| Kaggle | Dataset access and experimentation |
+
+### Technology Badges
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv" alt="Python TensorFlow and OpenCV">
+</p>
+
+---
+
+## 🔄 Complete Project Workflow
+
+The complete project pipeline is illustrated below:
+
+```mermaid
+flowchart TD
+    A[Chest X-Ray Dataset] --> B[Dataset Loading]
+    B --> C[Image Visualization]
+    C --> D[Image Preprocessing]
+    D --> E[Image Resizing and Normalization]
+    E --> F[Data Augmentation]
+    F --> G[VGG16 Transfer Learning]
+    G --> H[Custom Classification Layers]
+    H --> I[Model Compilation]
+    I --> J[Model Training]
+    J --> K[Validation]
+    K --> L[Model Evaluation]
+    L --> M[Predictions]
+    M --> N[Confusion Matrix]
+    N --> O[Classification Report]
+    O --> P[Performance Analysis]
+```
+
+---
+
+## 🏗️ Project Architecture
+
+The project follows a notebook-based deep learning workflow.
+
+```mermaid
+flowchart TB
+    A[Chest X-Ray Dataset]
+    B[Preprocessing Pipeline]
+    C[Data Augmentation]
+    D[VGG16 Feature Extractor]
+    E[Custom Classification Head]
+    F[Binary Classification]
+    G[Evaluation and Visualization]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+### Main Components
+
+1. **Dataset:** Provides Normal and Pneumonia chest X-ray images.
+2. **Preprocessing:** Resizes and normalizes input images.
+3. **Augmentation:** Introduces image variations during training.
+4. **Feature Extraction:** Uses pretrained VGG16.
+5. **Classification Head:** Learns the final binary classification.
+6. **Evaluation:** Analyzes model performance using test data and classification metrics.
+
+---
+
+## 🚀 Installation and Setup
+
+Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 
@@ -470,21 +661,29 @@ git clone https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-V
 cd Pneumonia-Classification-Using-VGG16
 ```
 
-### 3. Install Dependencies
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Activate it on Linux or macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
 
 ```bash
 pip install tensorflow numpy matplotlib seaborn scikit-learn pandas jupyter
 ```
-
-### 4. Download the Dataset
-
-**Download the Chest X-Ray Images (Pneumonia) dataset from Kaggle.**
-
-<a href="https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia">
-  <img src="https://img.shields.io/badge/DOWNLOAD-Kaggle_Dataset-20BEFF?style=for-the-badge&logo=kaggle" />
-</a>
-
-**Organize the dataset into the training, validation, and testing directories described above.**
 
 ### 5. Launch Jupyter Notebook
 
@@ -492,223 +691,75 @@ pip install tensorflow numpy matplotlib seaborn scikit-learn pandas jupyter
 jupyter notebook
 ```
 
-### 6. Execute the Notebook
-
-Open:
+Open the notebook:
 
 ```text
 Pneumonia Classiifcation.ipynb
 ```
 
-**Execute the notebook cells sequentially to perform preprocessing, model training, validation, and evaluation.**
+**Environment note:** TensorFlow compatibility depends on your Python version and operating system. Use a supported Python/TensorFlow combination if installation fails.
 
 ---
 
-# 🛠️ Technologies & Tools
+## ▶️ How to Run
 
-The project utilizes the following technologies:
+After installing the required libraries:
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-
-</div>
+1. Download the Chest X-Ray Pneumonia dataset.
+2. Extract the dataset.
+3. Organize the images into training, validation, and testing folders.
+4. Open the Jupyter Notebook.
+5. Configure the dataset paths in the notebook if necessary.
+6. Execute the notebook cells in sequence.
+7. Load and preprocess the chest X-ray images.
+8. Build the VGG16 transfer learning model.
+9. Train the model for the configured epochs.
+10. Evaluate the model using the test dataset.
+11. Review the learning curves, confusion matrix, and classification report.
 
 ---
 
-# 📂 Repository Structure
+## 📁 Repository Structure
+
+### Current Repository Structure
 
 ```text
 Pneumonia-Classification-Using-VGG16/
 │
-├── 📓 Pneumonia Classiifcation.ipynb
+├── Pneumonia Classiifcation.ipynb
 │
-└── 📘 README.md
+└── README.md
 ```
 
-**The notebook contains the data preprocessing, augmentation, VGG16 model implementation, training, evaluation, and visualization workflow.**
-
----
-
-# 🧠 Research Limitations
-
-**Although this project demonstrates the application of transfer learning for medical image classification, several limitations should be considered.**
-
-- **Dataset Dependency:** Model performance depends on the quality and distribution of the selected dataset.
-- **Generalizability:** Performance on external datasets and different patient populations requires independent evaluation.
-- **Model Interpretability:** VGG16 predictions require additional explainability techniques to better understand the visual features influencing classification.
-- **Clinical Validation:** The model has not been established as a clinically validated diagnostic system.
-- **Image Variability:** Differences in imaging equipment, image quality, and acquisition conditions may affect predictions.
-
-### 🔬 Potential Improvements
-
-- Explore fine-tuning of pretrained convolutional layers.
-- Compare VGG16 with ResNet50, DenseNet121, and EfficientNet.
-- Integrate Grad-CAM for visual explainability.
-- Investigate additional image augmentation strategies.
-- Evaluate model performance on independent datasets.
-
----
-
-# 🔁 Reproducibility & Research Transparency
-
-**This repository provides a Jupyter Notebook containing the implementation and experimental workflow.**
-
-**For reproducible experimentation, researchers should consider:**
-
-- Using the same dataset version.
-- Maintaining consistent image preprocessing.
-- Recording random seeds.
-- Using identical training configurations.
-- Documenting TensorFlow and Keras versions.
-- Reporting complete classification metrics.
-
-**Reproducing identical results may require matching the original software environment and experimental settings.**
-
----
-
-# ⚠️ Medical Research Disclaimer
-
-**This project is developed for educational, academic, and research purposes.**
-
-**The model is an experimental image classification system and is not intended to provide medical diagnoses, replace qualified healthcare professionals, or guide clinical treatment decisions.**
-
-**Its predictions should not be used as a substitute for professional medical evaluation.**
-
----
-
-# 🚀 Future Improvements
-
-**Potential directions for further development include:**
-
-- [ ] 🧠 Fine-tuning pretrained VGG16 layers.
-- [ ] 🔬 Comparing multiple CNN architectures.
-- [ ] 🔥 Integrating Grad-CAM visualization.
-- [ ] 📊 Adding ROC curves and AUC analysis.
-- [ ] ⚖️ Investigating class imbalance handling.
-- [ ] 🩺 Evaluating external chest X-ray datasets.
-- [ ] 🌐 Developing an interactive prediction interface.
-- [ ] 📈 Improving model interpretability and evaluation.
-
----
-
-# 👨‍💻 About the Author
-
-<div align="center">
-
-## Shahid Azam
-
-**Computer Science | Artificial Intelligence | Machine Learning**
-
-MS Computer Science — Artificial Intelligence Specialization
-
-Institute of Management Sciences, Peshawar, Pakistan
-
-I am interested in developing intelligent systems and exploring practical applications of Artificial Intelligence, Deep Learning, Computer Vision, and Machine Learning.
-
-### 🔬 Research Interests
-
-`Artificial Intelligence`  · `Machine Learning`  · `Deep Learning`  · `Healthcare AI` · `Predictive Modeling` · `Explainable AI` · `Natural Language Processing` · `Large Language Models`
-
----
-### 🌐 Connect With Me
-
-<a href="https://github.com/shahidazam2020-oss">
-  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
-  <img src="https://img.shields.io/badge/ResearchGate-Research_Profile-00CCBB?style=for-the-badge&logo=researchgate" />
-</a>
-
-<a href="https://orcid.org/0009-0001-6825-8863">
-  <img src="https://img.shields.io/badge/ORCID-Researcher_ID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
-</a>
-
-</div>
-
----
-
-# 🤝 Contributing
-
-**Contributions, suggestions, and constructive feedback are welcome.**
-
-**If you would like to improve this project:**
-
-1. Fork the repository.
-2. Create a new branch.
-3. Implement your improvements.
-4. Commit your changes.
-5. Submit a Pull Request.
-
-### 💡 Contribution Areas
-
-| Area | Possible Contributions |
-|:---|:---|
-| 🧠 Deep Learning | Alternative CNN architectures |
-| 🔥 Explainable AI | Grad-CAM and visualization |
-| 🖼️ Image Processing | Advanced preprocessing |
-| 📊 Evaluation | Additional classification metrics |
-| 📝 Documentation | Technical improvements |
-
-<div align="center">
-
-<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/issues">
-  <img src="https://img.shields.io/badge/REPORT-Open_Issue-orange?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://github.com/shahidazam2020-oss/Pneumonia-Classification-Using-VGG16/pulls">
-  <img src="https://img.shields.io/badge/CONTRIBUTE-Pull_Request-success?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
----
-
-# 📜 License
-
-**No explicit license is currently specified for this repository.**
-
-**Please contact the repository owner before redistributing or modifying project materials. Third-party datasets remain subject to their original licensing and usage terms.**
-
----
-
-# ⭐ Support This Project
-
-**If you find this project useful for your learning, research, or professional development:**
-
-- ⭐ Star this repository.
-- 🍴 Fork the project.
-- 🔗 Share it with your academic network.
-- 💡 Suggest improvements.
-- 🤝 Contribute to future development.
-
-**Your support and feedback are appreciated!**
-
----
-
-<div align="center">
-
-### 🫁 Advancing Medical Imaging Through Deep Learning
-
-**Artificial Intelligence • Computer Vision • Transfer Learning • Healthcare Research**
-
-<br>
-
-Made with ❤️ by **Shahid Azam**
-
-<sub>© 2026 | Deep Learning & Medical Image Classification Project</sub>
-
-</div>
+### Recommended Future Structure
+
+The following structure can be adopted as the project grows:
+
+```text
+Pneumonia-Classification-Using-VGG16/
+│
+├── README.md
+│
+├── Pneumonia Classiifcation.ipynb
+│
+├── requirements.txt
+│
+├── dataset/
+│   ├── train/
+│   │   ├── NORMAL/
+│   │   └── PNEUMONIA/
+│   │
+│   ├── val/
+│   │   ├── NORMAL/
+│   │   └── PNEUMONIA/
+│   │
+│   └── test/
+│       ├── NORMAL/
+│       └── PNEUMONIA/
+│
+├── models/
+│   └── pneumonia_vgg16_model.keras
+│
+└── results/
+    ├── sample_images.png
+    ├── training_accuracy.png
